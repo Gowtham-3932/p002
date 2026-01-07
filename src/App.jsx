@@ -20,7 +20,7 @@ class App extends Component {
         return (
             <div className='app'>
                 <div className='profile'>
-                    <img src={BASEURL+"Gowtham.jpeg"} alt='' />
+                    <img src={BASEURL+"/Gowtham.jpeg"} alt='' />
                     <div className='info'>
                         <legend className='name'>{data.name}</legend>
                         <legend className='role'>{data.role}</legend>
